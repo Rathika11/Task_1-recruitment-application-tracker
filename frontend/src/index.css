@@ -1,0 +1,136 @@
+/* GLOBAL */
+body {
+  margin: 0;
+  padding: 0;
+  background: #0d1117;
+  font-family: "Inter", sans-serif;
+  color: #e6edf3;
+}
+
+/* CONTAINER */
+.container {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+}
+
+/* HEADER */
+.header {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  margin-bottom: 25px;
+}
+
+.header h2 {
+  margin: 0 0 15px;
+  text-align: center;
+  font-size: 26px;
+  color: #58a6ff;
+}
+
+/* NAV BUTTONS */
+.flex {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.button {
+  padding: 10px 20px;
+  background: #af56df;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+.button:hover {
+  background: #b63ec6;
+  transform: scale(1.05);
+}
+
+/* CARDS */
+.card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.4);
+  margin-bottom: 20px;
+}
+
+/* FORM ROWS */
+.form-row {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-row label {
+  margin-bottom: 5px;
+  color: #8b949e;
+}
+
+input, select {
+  padding: 10px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  border-radius: 6px;
+}
+
+/* SUBMIT BUTTON */
+button[type=submit] {
+  width: 100%;
+  background: #1f6feb;
+}
+
+button[type=submit]:hover {
+  background: #388bfd;
+}
+
+/* TEXTAREA STYLING */
+textarea, .textarea {
+  padding: 10px;
+  background: #0d1117;
+  border: 1px solid #30363d;
+  color: #c9d1d9;
+  border-radius: 6px;
+  min-height: 80px;
+  resize: vertical;
+}
+
+/* CARD SPACING FIX */
+.card {
+  margin-bottom: 20px;
+}
+/* BUTTON DARK COLORS FIX */
+.button {
+  padding: 10px 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  color: white;
+}
+
+/* Hover effect */
+.button:hover {
+  opacity: 0.8;
+}
+
+/* STATUS TAG */
+.status {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+/* CARD FIX (common styling) */
+.card {
+  background: #161b22;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #30363d;
+}
